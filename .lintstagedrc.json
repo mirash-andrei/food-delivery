@@ -1,0 +1,10 @@
+{
+  "*.ts": [
+    "eslint --cache",
+    "vitest related --run"
+  ],
+  "*.vue": [
+    "eslint --cache",
+    "vitest related --run"
+  ]
+}

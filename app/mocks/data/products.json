@@ -1,0 +1,1549 @@
+[
+	{
+		"id": "6005a9ef0a92001e4be8494c",
+		"slug": "eggplant-lasagna",
+		"quantity": 1,
+		"order": 1,
+		"category": "meals",
+		"categoryName": "Горячее",
+		"name": "Лазанья с баклажанами",
+		"description": "Здоровая овощная лазанья с баклажанами, полная сыра, без пасты.",
+		"image": "assets/dishes/dish3.jpg",
+		"price": 1420,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 150,
+		"servingPeople": 1,
+		"portionSize": 250,
+		"unitType": "г",
+		"ingredients": [
+			"Крупные свежие баклажаны",
+			"Тертый сыр моцарелла",
+			"Черри помидоры",
+			"Свежий горошек",
+			"Итальянские травы"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8494d",
+				"name": "тостовый хлеб",
+				"description": "нарезанный хлеб",
+				"price": 300,
+				"quantity": 0,
+				"limit": 2
+			},
+			{
+				"id": "6005a9ef0a92001e4be8494e",
+				"name": "сыр пармезан",
+				"description": "контейнер 15г",
+				"price": 100,
+				"quantity": 0,
+				"limit": 5
+			}
+		],
+		"reviews": {
+			"totalRating": 56,
+			"totalReviews": 14,
+			"rating1": 0,
+			"rating2": 1,
+			"rating3": 3,
+			"rating4": 5,
+			"rating5": 5
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84946",
+		"slug": "prawn-spaghetti",
+		"quantity": 1,
+		"order": 2,
+		"category": "meals",
+		"categoryName": "Горячее",
+		"name": "Спагетти с креветками",
+		"description": "Попробуйте популярные лимонные и острые креветочные лингуини или приготовьте острые испанские морепродукты спагетти.",
+		"image": "assets/dishes/dish1.jpg",
+		"price": 2550,
+		"previousPrice": 3350,
+		"suggested": false,
+		"special": true,
+		"calories": 503,
+		"servingPeople": 2,
+		"portionSize": 500,
+		"unitType": "г",
+		"ingredients": [
+			"Чеснок",
+			"Сушёный красный перец чили",
+			"Сырые очищенные креветки",
+			"Бокал белого вина",
+			"Руккола"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84947",
+				"name": "дополнительные королевские креветки",
+				"description": "2 штуки",
+				"price": 200,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84948",
+				"name": "сыр пармезан",
+				"description": "контейнер 15г",
+				"price": 100,
+				"quantity": 0,
+				"limit": 5
+			}
+		],
+		"reviews": {
+			"totalRating": 40,
+			"totalReviews": 10,
+			"rating1": 0,
+			"rating2": 1,
+			"rating3": 2,
+			"rating4": 3,
+			"rating5": 4
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84949",
+		"slug": "chilli-prawn-linguine",
+		"quantity": 1,
+		"order": 3,
+		"category": "meals",
+		"categoryName": "Горячее",
+		"name": "Лингуини с острыми креветками",
+		"description": "Элегантное, низкокалорийное блюдо из морепродуктов, идеально для вечернего ужина, очень легкое и стильное.",
+		"image": "assets/dishes/dish2.jpg",
+		"price": 1800,
+		"previousPrice": 2300,
+		"suggested": true,
+		"special": false,
+		"calories": 333,
+		"servingPeople": 1,
+		"portionSize": 300,
+		"unitType": "г",
+		"ingredients": [
+			"Чеснок",
+			"Сырые королевские креветки",
+			"Черри помидоры",
+			"Свежий базилик",
+			"Руккола"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8494a",
+				"name": "салат из листьев",
+				"description": "50г салата",
+				"price": 800,
+				"quantity": 0,
+				"limit": 2
+			},
+			{
+				"id": "6005a9ef0a92001e4be8494b",
+				"name": "сыр пармезан",
+				"description": "контейнер 15г",
+				"price": 100,
+				"quantity": 0,
+				"limit": 5
+			}
+		],
+		"reviews": {
+			"totalRating": 69,
+			"totalReviews": 15,
+			"rating1": 0,
+			"rating2": 0,
+			"rating3": 1,
+			"rating4": 4,
+			"rating5": 10
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84955",
+		"slug": "tahini-cauliflower",
+		"quantity": 1,
+		"order": 4,
+		"category": "salads",
+		"categoryName": "салаты",
+		"name": "Цветная капуста с тахини",
+		"description": "Тахини — паста из кунжута, похожая на арахисовую пасту, но из кунжутных семян.",
+		"image": "assets/dishes/dish6.jpg",
+		"price": 2210,
+		"previousPrice": 3000,
+		"suggested": false,
+		"special": false,
+		"calories": 120,
+		"servingPeople": 1,
+		"portionSize": 200,
+		"unitType": "г",
+		"ingredients": [
+			"Lemon tahini dressing",
+			"Fresh green peas",
+			"Sweet red onions",
+			"Integral rice",
+			"Parsley leaves"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84956",
+				"name": "сливочно-сырный соус",
+				"description": "заправка для салата",
+				"price": 200,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84957",
+				"name": "зелёный салат",
+				"description": "100 г отборной зелени",
+				"price": 500,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 75,
+			"totalReviews": 17,
+			"rating1": 0,
+			"rating2": 1,
+			"rating3": 1,
+			"rating4": 4,
+			"rating5": 10
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8494f",
+		"slug": "hump-steak",
+		"quantity": 1,
+		"order": 5,
+		"category": "meals",
+		"categoryName": "Горячее",
+		"name": "Стейк из говяжьего горба",
+		"description": "Говяжий горб, томлённый на медленном огне с луком — очень насыщенное и сочное мясо.",
+		"image": "assets/dishes/dish4.jpg",
+		"price": 2400,
+		"previousPrice": 0,
+		"suggested": true,
+		"special": false,
+		"calories": 520,
+		"servingPeople": 1,
+		"portionSize": 300,
+		"unitType": "г",
+		"ingredients": [
+			"Lemon-pepper seasoning",
+			"Cups onion",
+			"Green olive paste",
+			"Cider vinegar",
+			"Rock salt"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84950",
+				"name": "белый рис",
+				"description": "порция на 1 человека",
+				"price": 600,
+				"quantity": 0,
+				"limit": 2
+			},
+			{
+				"id": "6005a9ef0a92001e4be84951",
+				"name": "жареный картофель",
+				"description": "гарнир 100 г",
+				"price": 400,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 186,
+			"totalReviews": 46,
+			"rating1": 1,
+			"rating2": 5,
+			"rating3": 5,
+			"rating4": 15,
+			"rating5": 20
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84952",
+		"slug": "lamb-cutlets",
+		"quantity": 1,
+		"order": 6,
+		"category": "meals",
+		"categoryName": "Горячееа",
+		"name": "Отбивные из ягнёнка",
+		"description": "Сочные бараничьи отбивные на гриле в пряном маринаде — пальчики оближешь.",
+		"image": "assets/dishes/dish5.jpg",
+		"price": 3250,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 425,
+		"servingPeople": 1,
+		"portionSize": 250,
+		"unitType": "г",
+		"ingredients": [
+			"Sweet paprika",
+			"Cayenne pepper",
+			"Garlic cloves",
+			"Coriander leaves",
+			"Ground cumin"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84953",
+				"name": "белый рис",
+				"description": "порция на 1 человека",
+				"price": 600,
+				"quantity": 0,
+				"limit": 2
+			},
+			{
+				"id": "6005a9ef0a92001e4be84954",
+				"name": "зелёный салат",
+				"description": "100 г отборной зелени",
+				"price": 500,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 243,
+			"totalReviews": 55,
+			"rating1": 1,
+			"rating2": 0,
+			"rating3": 4,
+			"rating4": 20,
+			"rating5": 30
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8495b",
+		"slug": "ribbon-mixed",
+		"quantity": 1,
+		"order": 7,
+		"category": "salads",
+		"categoryName": "салаты",
+		"name": "Летний салат «Риббон»",
+		"description": "Яркий летний салат из свежих и полезных ингредиентов с ароматной приправой.",
+		"image": "assets/dishes/dish8.jpg",
+		"price": 880,
+		"previousPrice": 0,
+		"suggested": true,
+		"special": false,
+		"calories": 110,
+		"servingPeople": 1,
+		"portionSize": 120,
+		"unitType": "г",
+		"ingredients": [
+			"Cherry tomatoes",
+			"Sauteed mushrooms",
+			"Lebanese cucumber",
+			"Sweet red onions",
+			"Yellow pepper"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8495c",
+				"name": "орехи и семена",
+				"description": "100 г полезных семян",
+				"price": 150,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be8495d",
+				"name": "ассорти оливок",
+				"description": "порция оливок",
+				"price": 300,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 201,
+			"totalReviews": 56,
+			"rating1": 1,
+			"rating2": 5,
+			"rating3": 10,
+			"rating4": 15,
+			"rating5": 20
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84958",
+		"slug": "pasta-salad",
+		"quantity": 1,
+		"order": 8,
+		"category": "salads",
+		"categoryName": "салаты",
+		"name": "Салат с пастой",
+		"description": "Свежий салат с пастой, хрустящими овощами и моцареллой в простой домашней заправке.",
+		"image": "assets/dishes/dish7.jpg",
+		"price": 1000,
+		"previousPrice": 1250,
+		"suggested": false,
+		"special": true,
+		"calories": 100,
+		"servingPeople": 1,
+		"portionSize": 180,
+		"unitType": "г",
+		"ingredients": [
+			"Mozzarella cheese",
+			"Flavorful Extras",
+			"Halved cherry tomatoes",
+			"Fresh parsley and basil",
+			"Thinly sliced zucchini "
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84959",
+				"name": "сливочно-сырный соус",
+				"description": "заправка для салата",
+				"price": 200,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be8495a",
+				"name": "ассорти оливок",
+				"description": "порция оливок",
+				"price": 300,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 47,
+			"totalReviews": 12,
+			"rating1": 2,
+			"rating2": 0,
+			"rating3": 1,
+			"rating4": 3,
+			"rating5": 6
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8495e",
+		"slug": "summer-radish",
+		"quantity": 1,
+		"order": 9,
+		"category": "salads",
+		"categoryName": "салаты",
+		"name": "Летний редис",
+		"description": "Полезный салат с оливковым маслом, уксусом, сахаром, чесноком и укропом.",
+		"image": "assets/dishes/dish9.jpg",
+		"price": 1120,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 85,
+		"servingPeople": 1,
+		"portionSize": 188,
+		"unitType": "г",
+		"ingredients": [
+			"Sliced radishes",
+			"Sliced red onion",
+			"Lebanese cucumber",
+			"White wine vinegar",
+			"Chopped fresh dill"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8495f",
+				"name": "заправка с зелёными оливками",
+				"description": "яркий вкус",
+				"price": 200,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84960",
+				"name": "чесночный хлеб",
+				"description": "корзинка хлеба",
+				"price": 450,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 80,
+			"totalReviews": 20,
+			"rating1": 2,
+			"rating2": 1,
+			"rating3": 2,
+			"rating4": 5,
+			"rating5": 10
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84964",
+		"slug": "double-rump-steak",
+		"quantity": 1,
+		"order": 10,
+		"category": "burgers",
+		"categoryName": "Бургеры",
+		"name": "Двойной ромп-стейк",
+		"description": "Классический домашний бургер с насыщенным вкусом, с луком и ароматными травами.",
+		"image": "assets/dishes/dish11.jpg",
+		"price": 1899,
+		"previousPrice": 2500,
+		"suggested": false,
+		"special": true,
+		"calories": 650,
+		"servingPeople": 1,
+		"portionSize": 420,
+		"unitType": "г",
+		"ingredients": [
+			"Rump Steak",
+			"Red onions",
+			"Cheddar cheese",
+			"Pickled cucumber",
+			"Special mayonnaise sauce"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84965",
+				"name": "картофель фри",
+				"description": "порция картофеля",
+				"price": 400,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84966",
+				"name": "дополнительный бекон",
+				"description": "3 ломтика",
+				"price": 300,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 345,
+			"totalReviews": 75,
+			"rating1": 0,
+			"rating2": 0,
+			"rating3": 5,
+			"rating4": 20,
+			"rating5": 50
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84961",
+		"slug": "spinach-persimmon",
+		"quantity": 1,
+		"order": 11,
+		"category": "salads",
+		"categoryName": "салаты",
+		"name": "Шпинат с хурмой",
+		"description": "Сладкая хурма уравновешивает кислинку граната и оттеняет кремовый козий сыр.",
+		"image": "assets/dishes/dish10.jpg",
+		"price": 1410,
+		"previousPrice": 1700,
+		"suggested": false,
+		"special": false,
+		"calories": 110,
+		"servingPeople": 1,
+		"portionSize": 230,
+		"unitType": "г",
+		"ingredients": [
+			"Fuyu persimmon",
+			"Chopped spinach",
+			"Pomegranate seeds",
+			"Goat cheese, crumbled",
+			"Sliced almonds"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84962",
+				"name": "дижонская горчица",
+				"description": "французская горчица",
+				"price": 350,
+				"quantity": 0,
+				"limit": 1
+			},
+			{
+				"id": "6005a9ef0a92001e4be84963",
+				"name": "дополнительный миндаль",
+				"description": "25 г нарезанного миндаля",
+				"price": 300,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 76,
+			"totalReviews": 20,
+			"rating1": 1,
+			"rating2": 2,
+			"rating3": 5,
+			"rating4": 4,
+			"rating5": 8
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84967",
+		"slug": "barbecue-burger",
+		"quantity": 1,
+		"order": 12,
+		"category": "burgers",
+		"categoryName": "Бургеры",
+		"name": "Барбекю‑бургер",
+		"description": "Свежая булочка бриошь с тонкими ломтями стейка на гриле, соусом с пармезаном, руколой и запечёнными томатами.",
+		"image": "assets/dishes/dish12.jpg",
+		"price": 1899,
+		"previousPrice": 0,
+		"suggested": true,
+		"special": false,
+		"calories": 540,
+		"servingPeople": 1,
+		"portionSize": 380,
+		"unitType": "г",
+		"ingredients": [
+			"Rump Steak",
+			"Grilled tomatoes",
+			"Rocket leaves",
+			"Vinaigrette",
+			"Special mustard sauce"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84968",
+				"name": "жареная полента",
+				"description": "порция поленты",
+				"price": 500,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84969",
+				"name": "ливанские соленья",
+				"description": "ассорти ярких солений",
+				"price": 450,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 186,
+			"totalReviews": 41,
+			"rating1": 1,
+			"rating2": 0,
+			"rating3": 5,
+			"rating4": 5,
+			"rating5": 30
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8496a",
+		"slug": "portobello-mushroom",
+		"quantity": 1,
+		"order": 13,
+		"category": "burgers",
+		"categoryName": "Бургеры",
+		"name": "Бургер с портобелло",
+		"description": "«Стейк» для вегетарианцев: подавайте на булочке с салатом, томатом и соусом айоли.",
+		"image": "assets/dishes/dish13.jpg",
+		"price": 1945,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 415,
+		"servingPeople": 1,
+		"portionSize": 290,
+		"unitType": "г",
+		"ingredients": [
+			"Portobello mushroom caps",
+			"Balsamic vinegar",
+			"Dried basil",
+			"Minced garlic",
+			"Provolone cheese"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8496b",
+				"name": "картофель из печи",
+				"description": "порция чипсов",
+				"price": 620,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be8496c",
+				"name": "салат с соусом винегрет",
+				"description": "миска 50 г",
+				"price": 100,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 115,
+			"totalReviews": 36,
+			"rating1": 2,
+			"rating2": 4,
+			"rating3": 5,
+			"rating4": 20,
+			"rating5": 5
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8496d",
+		"slug": "egg-sandwich",
+		"quantity": 1,
+		"order": 14,
+		"category": "burgers",
+		"categoryName": "Бургеры",
+		"name": "Яичный сэндвич",
+		"description": "Поджаренная цельнозерновая бейгл‑булочка с песто из базилика, салатом, томатом и сыром.",
+		"image": "assets/dishes/dish14.jpg",
+		"price": 820,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 312,
+		"servingPeople": 1,
+		"portionSize": 190,
+		"unitType": "г",
+		"ingredients": [
+			"Whole-grain bagel",
+			"Hard boiled egg, sliced",
+			"Leaf lettuce",
+			"Slices tomato",
+			"Provolone cheese"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8496e",
+				"name": "острый соус для макания",
+				"description": "маленький стаканчик",
+				"price": 100,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be8496f",
+				"name": "палочки моцареллы",
+				"description": "3 шт.",
+				"price": 250,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 103,
+			"totalReviews": 23,
+			"rating1": 0,
+			"rating2": 1,
+			"rating3": 2,
+			"rating4": 5,
+			"rating5": 15
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84970",
+		"slug": "tofu-mushroom",
+		"quantity": 1,
+		"order": 15,
+		"category": "burgers",
+		"categoryName": "Бургеры",
+		"name": "Тофу и грибы",
+		"description": "Полезный бургер с тофу и грибами с ярким, насыщенным вкусом.",
+		"image": "assets/dishes/dish15.jpg",
+		"price": 1115,
+		"previousPrice": 1400,
+		"suggested": false,
+		"special": true,
+		"calories": 250,
+		"servingPeople": 1,
+		"portionSize": 230,
+		"unitType": "г",
+		"ingredients": [
+			"Большие плоские шампиньоны",
+			"Марокканская приправа",
+			"Молодые листья рукколы",
+			"Ливанские огурцы",
+			"Листья мяты"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84971",
+				"name": "овощные наггетсы",
+				"description": "5 шт.",
+				"price": 350,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84972",
+				"name": "чесночный соус для макания",
+				"description": "маленький стаканчик",
+				"price": 100,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 94,
+			"totalReviews": 20,
+			"rating1": 0,
+			"rating2": 0,
+			"rating3": 1,
+			"rating4": 4,
+			"rating5": 15
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84973",
+		"slug": "tomato-juice",
+		"quantity": 1,
+		"order": 16,
+		"category": "drinks",
+		"categoryName": "Напитки",
+		"name": "Томатный сок",
+		"description": "Спелые томаты с сахаром уравновешивают естественную кислотность.",
+		"image": "assets/dishes/dish16.jpg",
+		"price": 760,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 140,
+		"servingPeople": 1,
+		"portionSize": 600,
+		"unitType": "мл",
+		"ingredients": [
+			"Садовые помидоры",
+			"Нарезанный сельдерей с листьями",
+			"Щепотка чёрного перца",
+			"Нарезанный лук",
+			"Листья мяты"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84974",
+				"name": "шпинат и кейл",
+				"description": "дополнительный вкус",
+				"price": 200,
+				"quantity": 0,
+				"limit": 1
+			},
+			{
+				"id": "6005a9ef0a92001e4be84975",
+				"name": "молотое льняное семя",
+				"description": "+3 г белка",
+				"price": 300,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 68,
+			"totalReviews": 15,
+			"rating1": 0,
+			"rating2": 0,
+			"rating3": 2,
+			"rating4": 3,
+			"rating5": 10
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84976",
+		"slug": "red-fruit-juice",
+		"quantity": 1,
+		"order": 17,
+		"category": "drinks",
+		"categoryName": "Напитки",
+		"name": "Сок из красных фруктов",
+		"description": "Кактусовая груша придаёт соку приятный аромат и сочетание вкусов с красными фруктами.",
+		"image": "assets/dishes/dish17.jpg",
+		"price": 1535,
+		"previousPrice": 0,
+		"suggested": true,
+		"special": false,
+		"calories": 140,
+		"servingPeople": 1,
+		"portionSize": 600,
+		"unitType": "мл",
+		"ingredients": [
+			"Клубника",
+			"Кактусовые груши",
+			"Свежая клюква",
+			"Малина",
+			"Сок красного грейпфрута"
+		],
+		"maxAdditionals": 3,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84977",
+				"name": "сгущённое молоко",
+				"description": "для сладости",
+				"price": 100,
+				"quantity": 0,
+				"limit": 1
+			},
+			{
+				"id": "6005a9ef0a92001e4be84978",
+				"name": "молотое льняное семя",
+				"description": "+3 г белка",
+				"price": 300,
+				"quantity": 0,
+				"limit": 2
+			}
+		],
+		"reviews": {
+			"totalRating": 68,
+			"totalReviews": 15,
+			"rating1": 0,
+			"rating2": 0,
+			"rating3": 2,
+			"rating4": 3,
+			"rating5": 10
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84979",
+		"slug": "guarana-soft-drink",
+		"quantity": 1,
+		"order": 18,
+		"category": "drinks",
+		"categoryName": "Напитки",
+		"name": "Напиток «Гуарана»",
+		"description": "Кактусовая груша придаёт приятный аромат и сочетание вкусов с красными фруктами.",
+		"image": "assets/dishes/dish18.jpg",
+		"price": 350,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 620,
+		"servingPeople": 1,
+		"portionSize": 1,
+		"unitType": "und",
+		"ingredients": [
+			"Газированная вода",
+			"Экстракт гуараны",
+			"Ароматизатор и карамельный краситель",
+			"Сорбат калия"
+		],
+		"maxAdditionals": 2,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8497a",
+				"name": "кубики льда",
+				"description": "стакан со льдом",
+				"price": 0,
+				"quantity": 0,
+				"limit": 1
+			},
+			{
+				"id": "6005a9ef0a92001e4be8497b",
+				"name": "трубочка",
+				"description": "пластиковая трубочка",
+				"price": 0,
+				"quantity": 0,
+				"limit": 1
+			}
+		],
+		"reviews": {
+			"totalRating": 70,
+			"totalReviews": 15,
+			"rating1": 0,
+			"rating2": 0,
+			"rating3": 0,
+			"rating4": 5,
+			"rating5": 10
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8497c",
+		"slug": "enery-green-juice",
+		"quantity": 1,
+		"order": 19,
+		"category": "drinks",
+		"categoryName": "Напитки",
+		"name": "Энергетический зелёный смузи",
+		"description": "Кактусовая груша придаёт приятный аромат и сочетание вкусов с красными фруктами.",
+		"image": "assets/dishes/dish19.jpg",
+		"price": 1000,
+		"previousPrice": 1300,
+		"suggested": false,
+		"special": true,
+		"calories": 202,
+		"servingPeople": 1,
+		"portionSize": 450,
+		"unitType": "мл",
+		"ingredients": ["Свежий авокадо", "Зелёные и красные яблоки", "Семена льна", "Коричневый сахар"],
+		"maxAdditionals": 2,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8497d",
+				"name": "сгущённое молоко",
+				"description": "для сладости",
+				"price": 100,
+				"quantity": 0,
+				"limit": 1
+			},
+			{
+				"id": "6005a9ef0a92001e4be8497e",
+				"name": "лимонный сок",
+				"description": "для баланса вкуса",
+				"price": 50,
+				"quantity": 0,
+				"limit": 1
+			}
+		],
+		"reviews": {
+			"totalRating": 90,
+			"totalReviews": 20,
+			"rating1": 0,
+			"rating2": 0,
+			"rating3": 0,
+			"rating4": 10,
+			"rating5": 10
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8497f",
+		"slug": "acai-smoothie",
+		"quantity": 1,
+		"order": 20,
+		"category": "drinks",
+		"categoryName": "Напитки",
+		"name": "Смузи с асаи",
+		"description": "Идеальный смузи для любителей классического сочетания клубники и банана.",
+		"image": "assets/dishes/dish20.jpg",
+		"price": 1840,
+		"previousPrice": 2500,
+		"suggested": true,
+		"special": false,
+		"calories": 202,
+		"servingPeople": 1,
+		"portionSize": 450,
+		"unitType": "мл",
+		"ingredients": [
+			"Замороженное пюре асаи",
+			"Миндальное молоко",
+			"Замороженная черника",
+			"Свежие бананы",
+			"Греческий йогурт"
+		],
+		"maxAdditionals": 2,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84980",
+				"name": "мёд",
+				"description": "дополнительная сладость",
+				"price": 200,
+				"quantity": 0,
+				"limit": 1
+			},
+			{
+				"id": "6005a9ef0a92001e4be84981",
+				"name": "кленовый сироп",
+				"description": "дополнительная сладость",
+				"price": 100,
+				"quantity": 0,
+				"limit": 1
+			}
+		],
+		"reviews": {
+			"totalRating": 183,
+			"totalReviews": 40,
+			"rating1": 0,
+			"rating2": 2,
+			"rating3": 3,
+			"rating4": 5,
+			"rating5": 30
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84982",
+		"slug": "chocolate-cake",
+		"quantity": 1,
+		"order": 21,
+		"category": "desserts",
+		"categoryName": "десерты",
+		"name": "Шоколадный торт",
+		"description": "Насыщенный и влажный шоколадный торт с ванильной эссенцией.",
+		"image": "assets/dishes/dish21.jpg",
+		"price": 1000,
+		"previousPrice": 1300,
+		"suggested": false,
+		"special": false,
+		"calories": 720,
+		"servingPeople": 1,
+		"portionSize": 1,
+		"unitType": "ea",
+		"ingredients": [
+			"Несладкое какао-порошок",
+			"Миндальное молоко",
+			"Яйца",
+			"Ванильный экстракт",
+			"Шоколадный батончик"
+		],
+		"maxAdditionals": 5,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84983",
+				"name": "эспрессо",
+				"description": "кофемашина эспрессо",
+				"price": 400,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84984",
+				"name": "газированная вода",
+				"description": "бутылка 300 мл",
+				"price": 250,
+				"quantity": 0,
+				"limit": 3
+			}
+		],
+		"reviews": {
+			"totalRating": 140,
+			"totalReviews": 30,
+			"rating1": 0,
+			"rating2": 0,
+			"rating3": 0,
+			"rating4": 10,
+			"rating5": 20
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84985",
+		"slug": "creamy-mousse",
+		"quantity": 1,
+		"order": 22,
+		"category": "desserts",
+		"categoryName": "десерты",
+		"name": "Нежный мусс",
+		"description": "Нежный мусс, в который добавляют клубнику непосредственно перед подачей.",
+		"image": "assets/dishes/dish22.jpg",
+		"price": 1520,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 540,
+		"servingPeople": 2,
+		"portionSize": 1,
+		"unitType": "ea",
+		"ingredients": ["Клубника", "Миндальное молоко", "Коричневый сахар", "Ванильный экстракт", "Сливки"],
+		"maxAdditionals": 5,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84986",
+				"name": "вишнёвый сок",
+				"description": "получается великолепно",
+				"price": 300,
+				"quantity": 0,
+				"limit": 2
+			},
+			{
+				"id": "6005a9ef0a92001e4be84987",
+				"name": "крем шантильи",
+				"description": "для украшения десерта",
+				"price": 100,
+				"quantity": 0,
+				"limit": 3
+			}
+		],
+		"reviews": {
+			"totalRating": 132,
+			"totalReviews": 28,
+			"rating1": 0,
+			"rating2": 1,
+			"rating3": 0,
+			"rating4": 5,
+			"rating5": 22
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84988",
+		"slug": "caramelized-banana",
+		"quantity": 1,
+		"order": 23,
+		"category": "desserts",
+		"categoryName": "десерты",
+		"name": "Карамелизованный банан",
+		"description": "Идеальный сладкий банановый десерт — в меру и по особым случаям.",
+		"image": "assets/dishes/dish23.jpg",
+		"price": 1800,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 422,
+		"servingPeople": 2,
+		"portionSize": 1,
+		"unitType": "ea",
+		"ingredients": [
+			"Нарезанные бананы",
+			"Сахарный песок",
+			"Посыпать корицей",
+			"Сгущённое молоко"
+		],
+		"maxAdditionals": 5,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84989",
+				"name": "корица",
+				"description": "щепотка сладости",
+				"price": 100,
+				"quantity": 0,
+				"limit": 2
+			},
+			{
+				"id": "6005a9ef0a92001e4be8498a",
+				"name": "шоколадные палочки",
+				"description": "3 шт.",
+				"price": 300,
+				"quantity": 0,
+				"limit": 3
+			}
+		],
+		"reviews": {
+			"totalRating": 67,
+			"totalReviews": 15,
+			"rating1": 1,
+			"rating2": 0,
+			"rating3": 0,
+			"rating4": 4,
+			"rating5": 10
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8498e",
+		"slug": "dutch-pie",
+		"quantity": 1,
+		"order": 24,
+		"category": "desserts",
+		"categoryName": "десерты",
+		"name": "Голландский пирог",
+		"description": "Вкусный кусочек к кофе или как особенный десерт.",
+		"image": "assets/dishes/dish25.jpg",
+		"price": 1220,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": true,
+		"calories": 410,
+		"servingPeople": 1,
+		"portionSize": 1,
+		"unitType": "ea",
+		"ingredients": [
+			"Медовые крекеры Грэм",
+			"Сладкое сгущённое молоко",
+			"Миндальное молоко",
+			"Тёмный шоколад",
+			"Жирные сливки"
+		],
+		"maxAdditionals": 6,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8498f",
+				"name": "эспрессо",
+				"description": "кофемашина эспрессо",
+				"price": 400,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84990",
+				"name": "газированная вода",
+				"description": "бутылка 300 мл",
+				"price": 250,
+				"quantity": 0,
+				"limit": 3
+			}
+		],
+		"reviews": {
+			"totalRating": 88,
+			"totalReviews": 22,
+			"rating1": 1,
+			"rating2": 1,
+			"rating3": 5,
+			"rating4": 5,
+			"rating5": 10
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8498b",
+		"slug": "cheesecake",
+		"quantity": 1,
+		"order": 25,
+		"category": "desserts",
+		"categoryName": "десерты",
+		"name": "Чизкейк",
+		"description": "Классический нью‑йоркский чизкейк с коржом из крекеров и высокими бортами.",
+		"image": "assets/dishes/dish24.jpg",
+		"price": 1460,
+		"previousPrice": 2000,
+		"suggested": true,
+		"special": false,
+		"calories": 380,
+		"servingPeople": 1,
+		"portionSize": 1,
+		"unitType": "ea",
+		"ingredients": [
+			"Яйца",
+			"Ванильный экстракт",
+			"Миндальное молоко",
+			"Жирные сливки для взбивания",
+			"Свежая малина"
+		],
+		"maxAdditionals": 6,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8498c",
+				"name": "эспрессо",
+				"description": "кофемашина эспрессо",
+				"price": 400,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be8498d",
+				"name": "газированная вода",
+				"description": "бутылка 300 мл",
+				"price": 250,
+				"quantity": 0,
+				"limit": 3
+			}
+		],
+		"reviews": {
+			"totalRating": 206,
+			"totalReviews": 46,
+			"rating1": 1,
+			"rating2": 0,
+			"rating3": 5,
+			"rating4": 10,
+			"rating5": 30
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84991",
+		"slug": "fries-cheddar",
+		"quantity": 1,
+		"order": 26,
+		"category": "snacks",
+		"categoryName": "Закуски",
+		"name": "Картофель фри с чеддером",
+		"description": "Хрустящий картофель фри с расплавленным сыром и дымным беконом.",
+		"image": "assets/dishes/dish26.jpg",
+		"price": 2510,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": false,
+		"calories": 513,
+		"servingPeople": 3,
+		"portionSize": 500,
+		"unitType": "г",
+		"ingredients": [
+			"Хрустящий картофель фри",
+			"Сыр чеддер",
+			"Копчёный бекон",
+			"Свежие травы",
+			"Щепотка перца и соли"
+		],
+		"maxAdditionals": 6,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84992",
+				"name": "острая майонезная заправка",
+				"description": "соус для макания",
+				"price": 200,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84993",
+				"name": "тёртый сыр",
+				"description": "15 г сыра",
+				"price": 250,
+				"quantity": 0,
+				"limit": 3
+			}
+		],
+		"reviews": {
+			"totalRating": 120,
+			"totalReviews": 27,
+			"rating1": 1,
+			"rating2": 1,
+			"rating3": 3,
+			"rating4": 2,
+			"rating5": 20
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84994",
+		"slug": "fried-chicken",
+		"quantity": 1,
+		"order": 27,
+		"category": "snacks",
+		"categoryName": "Закуски",
+		"name": "Жареная курица",
+		"description": "Хрустящая, сочная и идеально приправленная — настоящая лучшая жареная курица.",
+		"image": "assets/dishes/dish27.jpg",
+		"price": 3365,
+		"previousPrice": 0,
+		"suggested": false,
+		"special": true,
+		"calories": 621,
+		"servingPeople": 2,
+		"portionSize": 350,
+		"unitType": "г",
+		"ingredients": [
+			"Лимонный сок",
+			"Кориандр и петрушка",
+			"Чесночный порошок",
+			"Сушёный тимьян",
+			"Щепотка перца и соли"
+		],
+		"maxAdditionals": 6,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84995",
+				"name": "острая майонезная заправка",
+				"description": "соус для макания",
+				"price": 200,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84996",
+				"name": "соус из чёрных оливок",
+				"description": "соус для макания",
+				"price": 150,
+				"quantity": 0,
+				"limit": 3
+			}
+		],
+		"reviews": {
+			"totalRating": 295,
+			"totalReviews": 65,
+			"rating1": 1,
+			"rating2": 0,
+			"rating3": 2,
+			"rating4": 22,
+			"rating5": 40
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be84997",
+		"slug": "crispy-pork-crackling",
+		"quantity": 1,
+		"order": 28,
+		"category": "snacks",
+		"categoryName": "Закуски",
+		"name": "Хрустящая свиная шкварка",
+		"description": "Хрустящие шкварки — одна из самых популярных закусок.",
+		"image": "assets/dishes/dish28.jpg",
+		"price": 2800,
+		"previousPrice": 3100,
+		"suggested": true,
+		"special": false,
+		"calories": 610,
+		"servingPeople": 3,
+		"portionSize": 550,
+		"unitType": "г",
+		"ingredients": ["Кусочки свиной шкурки", "Оливковое масло", "Тёртый имбирь", "Морская соль"],
+		"maxAdditionals": 6,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be84998",
+				"name": "острая майонезная заправка",
+				"description": "соус для макания",
+				"price": 200,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be84999",
+				"name": "сладкий соевый соус",
+				"description": "соус для макания",
+				"price": 150,
+				"quantity": 0,
+				"limit": 3
+			}
+		],
+		"reviews": {
+			"totalRating": 293,
+			"totalReviews": 61,
+			"rating1": 0,
+			"rating2": 0,
+			"rating3": 1,
+			"rating4": 10,
+			"rating5": 50
+		}
+	},
+	{
+		"id": "6005a9ef0a92001e4be8499a",
+		"slug": "skillet-nachos",
+		"quantity": 1,
+		"order": 29,
+		"category": "snacks",
+		"categoryName": "Закуски",
+		"name": "Начос на сковороде",
+		"description": "Настоящие домашние начос — это настоящее открытие.",
+		"image": "assets/dishes/dish29.jpg",
+		"price": 3000,
+		"previousPrice": 3500,
+		"suggested": true,
+		"special": false,
+		"calories": 340,
+		"servingPeople": 2,
+		"portionSize": 450,
+		"unitType": "г",
+		"ingredients": [
+			"Лимонный сок",
+			"Кориандр и петрушка",
+			"Чесночный порошок",
+			"Сушёный тимьян",
+			"Щепотка перца и соли"
+		],
+		"maxAdditionals": 6,
+		"additionals": [
+			{
+				"id": "6005a9ef0a92001e4be8499b",
+				"name": "сметана",
+				"description": "соус для макания",
+				"price": 100,
+				"quantity": 0,
+				"limit": 3
+			},
+			{
+				"id": "6005a9ef0a92001e4be8499c",
+				"name": "гуакамоле",
+				"description": "соус на основе авокадо",
+				"price": 200,
+				"quantity": 0,
+				"limit": 3
+			}
+		],
+		"reviews": {
+			"totalRating": 382,
+			"totalReviews": 81,
+			"rating1": 0,
+			"rating2": 1,
+			"rating3": 0,
+			"rating4": 20,
+			"rating5": 60
+		}
+	}
+]
+

@@ -1,0 +1,26 @@
+[
+	{
+		"id": "burgers",
+		"name": "Бургеры"
+	},
+	{
+		"id": "desserts",
+		"name": "Десерты"
+	},
+	{
+		"id": "drinks",
+		"name": "Напитки"
+	},
+	{
+		"id": "meals",
+		"name": "Горячее"
+	},
+	{
+		"id": "salads",
+		"name": "Салаты"
+	},
+	{
+		"id": "snacks",
+		"name": "Закуски"
+	}
+]
